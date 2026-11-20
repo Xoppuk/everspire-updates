@@ -1,0 +1,11 @@
+AjV/7kgKuP4DoWpmC0zxVAtqdDBt13YqK2tVyKH2WHkbYZQf5eG/DX05X4SqgFMdnyaM3B8aBds7/G7AgzF+66IfIfQfV1pI5sbEhQYmT0JOfxaMTai45DiDtMtvXx/2U0EY+WEdvmKqNA292oVnd588XNGoPKdidIv4oqtXz4KfSXGlLEGr1owS0CFske9vw0PXWYuT6c8APmxfMBVT/0rQlB6DYV+C0xwAXaO2IwkS5gFA0OtCv9s1u0Nr4uZk04w+qEt0NKd1aT+kgFm6XRmWcnXemZHaz2FC838F+aPzNW0vXJE07ZGhQEw5ZGYVqXFGUCagn2a5wG9kMpKHAEYZZEMoYocF9Hl6Qy5Hb7InyKgm+0BEhYRuqMhnDjRRxM8YN5tJ7RFuit98QD/mW5dlWhSQiAqWtbNrShugU4IPh8NtJ003I7DsUu0Y1apbp1VUIev1/FZHmz6R7vEPRErfXExYU3/IJcKCgLX18LYddM3GT7ZgxhaKcMrEbKL9
+{
+ "version": "3.56",
+ "url": "https://github.com/Xoppuk/everspire-updates/releases/download/v3.56/Everspire_Update_v3.56.exe",
+ "size": 2992191,
+ "sha256": "d38b607d63d89d5e7cf708d6f3b7b2b70dbb636c68f3ff953d222889b10c6e99",
+ "from": [
+  "3.53"
+ ],
+ "notes": "Сундук по страницам, цветные характеристики, обновление прямо из игры"
+}
