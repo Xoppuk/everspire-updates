@@ -1,11 +1,12 @@
-AjV/7kgKuP4DoWpmC0zxVAtqdDBt13YqK2tVyKH2WHkbYZQf5eG/DX05X4SqgFMdnyaM3B8aBds7/G7AgzF+66IfIfQfV1pI5sbEhQYmT0JOfxaMTai45DiDtMtvXx/2U0EY+WEdvmKqNA292oVnd588XNGoPKdidIv4oqtXz4KfSXGlLEGr1owS0CFske9vw0PXWYuT6c8APmxfMBVT/0rQlB6DYV+C0xwAXaO2IwkS5gFA0OtCv9s1u0Nr4uZk04w+qEt0NKd1aT+kgFm6XRmWcnXemZHaz2FC838F+aPzNW0vXJE07ZGhQEw5ZGYVqXFGUCagn2a5wG9kMpKHAEYZZEMoYocF9Hl6Qy5Hb7InyKgm+0BEhYRuqMhnDjRRxM8YN5tJ7RFuit98QD/mW5dlWhSQiAqWtbNrShugU4IPh8NtJ003I7DsUu0Y1apbp1VUIev1/FZHmz6R7vEPRErfXExYU3/IJcKCgLX18LYddM3GT7ZgxhaKcMrEbKL9
+qHTA2Kpc3pPohowXMhyUDgkxMZXbSqjAbRanS6ZesSiQS3NESdahZ6i3xxCBI+LxeSYKqqF3XNcROBWV1SQeU27c5EXDV/lPuhQE/pWA+b6s439uIKIsfrmoiUSD0Hr6ltSBuJ6p7giRtN/WIVxsGQKbJ7Ws2qya5+WPBlms+bSbtx/Hu9H2v4aypa95TTYvH7IBapiHYzST5kS2d+2fYMZafCH2OqVHH6ulPVa/DuMQrY32OBQjDnrTwcuXJEfk34DwYalLZFJqA0eogObLaWbdi7193wd7A8wfK0HWt7LdNsLxKgFmDRhxZV0QUOMnW2m4uIOA/dsQ+HmkiX0N5bWZ2qWk8QbMfeslHfmgyZTF9cVQ8yyN/JX5e2o9WXlpkDjipAkZs9MT7DWg0XIPmzvRYt6BuqS1uOdnC9V6zuSBbwI1rouAetCOJXfOLpgqOeVbqBps4QSpfdPWP7WMMXGRf3YySdKUKHE9ITPEWsvCvCYzOvMG9oBJCd8Z12ks
 {
- "version": "3.56",
- "url": "https://github.com/Xoppuk/everspire-updates/releases/download/v3.56/Everspire_Update_v3.56.exe",
- "size": 2992191,
- "sha256": "d38b607d63d89d5e7cf708d6f3b7b2b70dbb636c68f3ff953d222889b10c6e99",
+ "version": "3.68",
+ "url": "https://github.com/Xoppuk/everspire-updates/releases/download/v3.68/Everspire_Update_v3.68.exe",
+ "size": 27832455,
+ "sha256": "3b37cb65520fd42d64b4a1c4d6d584f68b05dd33292bd333fb6e333d36ede741",
  "from": [
-  "3.53"
+  "3.53",
+  "3.56"
  ],
- "notes": "Сундук по страницам, цветные характеристики, обновление прямо из игры"
+ "notes": "Боссы дня и недели стали опасными: подстраиваются под силу отряда, давят натиском, с них может выпасть трофей. Дары и память Шпиля. Арена открыта сразу, сундук с прокруткой, продажа и разбор лишнего по редкостям. Плавильня берёт вещи только от легендарных. Кнопка «Наследие», новый журнал, питомцы в окне отряда, манекен с окном урона, отряд у костра в лагере."
 }
