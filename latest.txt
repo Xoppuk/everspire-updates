@@ -1,13 +1,14 @@
-mlilPmlmauxMNuURIC8OcW3FccmUpfESixif35mf8ElFyAmSIpLDp2/VR6XOtrXt6rJ5rs4avDCysZo2/zQRd7HcGDQcqgIbufOlY4rLfXuGQkiKp/Si9JXfF59116vQcVJU2neiDWaAWNDDhhPpf3aeb7WM1x2V+UZeWKPt/x2JqTeXMQ+xVAia5YtQiGLTVTDzM+/E7EAswd9piTpDlppxlT3dmANhXSORa8UTbcltDGuHl7jGy/PjOGPds5lB33hzQsjsTUIk+eXq4QDUmMDEucV2bAAqoszr3Jiv1PAI2FTLULsPL7E6ekGRZgOWNFgzGDXLVou1mNbuBW9frZbZtQ3jcfyhVydZaULoJq+g8n4H54aOyz0LDTcEqYUOPIMS0v1PjpzFjEfLe6OKQaH1vYr/+odPnka5IBBEhaF+aU3kKZWeXNwAOi/YBmb+OT95mhSAc0k3MunZoYq1eZmnuJB3M0boh7EQRGooenC/ZADQJ14ADCol+LJImeIa
+mU8+pnC97ZL+2jlK1Eoh2tqedBvkb+PHVjbgNkoaoHelSW5CnUXu8cUeHVPSVizvOgKbxWVdEFuMfEaV+Si/mBqQsaub4Thn/p1Y3Nqe4fKpd6bLWfR7HWNCCR8jGYyo+E4ROpYlMCUDjwPoCn5y307q21k+i1hlJLPrZt919QSdkJlTmR4nXNwY1w1qqFztajSdO34W+e/ouPLrvFKV1soS5KFwIoo0kcv1a+dYOr++zRitH6sPVIIArHJPl4ETyXQN4ughJZw+BNiUa6+WkyXRW1zh0qnw9AYVQbSRAg2nun41iNEJJeAnbLu++c0dUxYXEycjqboM2GYwUEdngR+XF9g02in1B5bfPuItMdpGHnlzRcMSYeG0xb4N6jjoFQnkbdwwFUO7YG2poAt5hcB1j3fjq95WP238xIfhf2M1lYjUqtVc9BJrCvrqMa1vgfHKK3e4nvIykzZBEeSUuyJzdX7158D0eijaTSfnOYEZ595y27N80gQAbJDhNoPj
 {
- "version": "3.69",
- "url": "https://github.com/Xoppuk/everspire-updates/releases/download/v3.69/Everspire_Update_v3.69.exe",
- "size": 27829474,
- "sha256": "40a196e816cfd0075e62fed2754300e8327ffc2c60eeb324ec758aea6fe5d783",
+ "version": "3.72",
+ "url": "https://github.com/Xoppuk/everspire-updates/releases/download/v3.72/Everspire_Update_v3.72.exe",
+ "size": 27834796,
+ "sha256": "12ba7fda2941c65a41e7d728b7ecef6e7ada070174251871593c54eb4abd98dc",
  "from": [
   "3.53",
   "3.56",
-  "3.68"
+  "3.68",
+  "3.69"
  ],
- "notes": "Окно «Что нового»: открывается само после обновления, в нём все версии по порядку и коротко, что изменилось. Найти его потом: настройки, кнопка «ЧТО НОВОГО»."
+ "notes": "Админка: кнопки «заново» снимают откат боссов арены, можно драться с ними сколько угодно раз. Поля ввода стали тёмными, цифры в них читаются."
 }
