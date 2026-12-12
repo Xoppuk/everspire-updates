@@ -1,14 +1,15 @@
-mU8+pnC97ZL+2jlK1Eoh2tqedBvkb+PHVjbgNkoaoHelSW5CnUXu8cUeHVPSVizvOgKbxWVdEFuMfEaV+Si/mBqQsaub4Thn/p1Y3Nqe4fKpd6bLWfR7HWNCCR8jGYyo+E4ROpYlMCUDjwPoCn5y307q21k+i1hlJLPrZt919QSdkJlTmR4nXNwY1w1qqFztajSdO34W+e/ouPLrvFKV1soS5KFwIoo0kcv1a+dYOr++zRitH6sPVIIArHJPl4ETyXQN4ughJZw+BNiUa6+WkyXRW1zh0qnw9AYVQbSRAg2nun41iNEJJeAnbLu++c0dUxYXEycjqboM2GYwUEdngR+XF9g02in1B5bfPuItMdpGHnlzRcMSYeG0xb4N6jjoFQnkbdwwFUO7YG2poAt5hcB1j3fjq95WP238xIfhf2M1lYjUqtVc9BJrCvrqMa1vgfHKK3e4nvIykzZBEeSUuyJzdX7158D0eijaTSfnOYEZ595y27N80gQAbJDhNoPj
+fKfvLIgA3shHNB5oQlNv8vJMEfOUcKUMCOVdK4jq7Qk3FZ2PeOzp+XPhnu09FUJW5E1fgnUQUuArnVJoQS8XeI/qZ4qfucxPJ6gO6QbLK5v/yqbHxzjmH5kvNML1ScQa6H/kl+fpwsa7gbRQ6Mg9WwJletkBMlG2SVkrlXnOcvwmGdrDN6DTfWL5yn6OCXEvU79A9D+FCzCmkxVfsNIUDxOX5UMG5uO9yROWuqUYqAUSG2tRXePv/E0qZuQl2wz7Sl5K/EQqawLNbWkglEwO5ykZt4/rVX+mn5uBEhkrTg1UFFbZJKIJ0C5Rf+JkI9qUN6SQWwGii47BBXh1kbEQ+oGhpCwQzJII/BVl5+DAIx6hQmQNQJBEab49gE7syPxVssbutZcorAe4wbGfMeqZq1jSJMeQxb2h7KJsccxhp8kC2tY1SQVjslw2yhU2uqHN054SFQ1ojF+5qv9uCTUVK/sjL/tO3kD1p4wOdeHuKThQL77mvA7thQCF7qwyvaQP
 {
- "version": "3.72",
- "url": "https://github.com/Xoppuk/everspire-updates/releases/download/v3.72/Everspire_Update_v3.72.exe",
- "size": 27834796,
- "sha256": "12ba7fda2941c65a41e7d728b7ecef6e7ada070174251871593c54eb4abd98dc",
+ "version": "3.80",
+ "url": "https://github.com/Xoppuk/everspire-updates/releases/download/v3.80/Everspire_Update_v3.80.exe",
+ "size": 28304668,
+ "sha256": "f1264a992862c9682591386c8603e2b8fdf4a3646628be7e9e3465e10d448ca6",
  "from": [
   "3.53",
   "3.56",
   "3.68",
-  "3.69"
+  "3.69",
+  "3.72"
  ],
- "notes": "Админка: кнопки «заново» снимают откат боссов арены, можно драться с ними сколько угодно раз. Поля ввода стали тёмными, цифры в них читаются."
+ "notes": "Бой: рыцарь бьёт только вплотную, цифры урона читаются. Алмазная пыль для доводки, уровни 18–31 легче."
 }
